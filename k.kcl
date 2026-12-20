@@ -1,6 +1,6 @@
 package {
     name = "vcs_describe"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0934 K 版本描述生成 (开发与运维 / 版本控制)"
