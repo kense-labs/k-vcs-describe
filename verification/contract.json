@@ -1,0 +1,8 @@
+{
+  "scope": "Git 版本描述生成器，精确命中标签（distance==0）输出纯标签名，领先提交则拼接 <tag>-<dist>-g<short> 并按需追加 -dirty 后缀。",
+  "domain": "标签合法性、领先提交距离 0..2、短哈希合法性与脏树标志共 32 组版本描述生成。",
+  "mutant": [
+    "    if distance > 0 {",
+    "    if distance > 1 {"
+  ]
+}
