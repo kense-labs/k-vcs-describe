@@ -1,6 +1,6 @@
 # k-vcs-describe
 
-K0934 · 版本描述生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0934 · 版本描述生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Git 版本描述生成器，精确命中标签（distance==0）输出纯标签名，领先提交则拼接 <tag>-<dist>-g<short> 并按需追加 -dirty 后缀。
 
@@ -11,7 +11,7 @@ Git 版本描述生成器，精确命中标签（distance==0）输出纯标签�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vcs_describe;`：
 
 ```sh
-k add kense-labs/k-vcs-describe --version "^0.1.0"
+k add kense-labs/k-vcs-describe --version "^0.1.1"
 k lock
 k audit
 ```
