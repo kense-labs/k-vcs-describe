@@ -1,7 +1,7 @@
 namespace vcs_describe;
 
 import std;
-import .internal.core;
+import .internal.vcs_describe_core;
 
 struct DescribeOut {
     ok:        bool     = false,
@@ -21,7 +21,7 @@ fn describe_commit(tag: const u8[:], distance: i64, short_sha: const u8[:], dirt
     if tag.len == 0 || tag.len > 24 || distance < 0 {
         return DescribeOut { ok: false, rc: 1, .. };
     }
-    if !core::is_short_hex(short_sha) {
+    if !vcs_describe_core::is_short_hex(short_sha) {
         return DescribeOut { ok: false, rc: 2, .. };
     }
     var buf: u8[>..] = [];
