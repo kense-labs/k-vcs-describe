@@ -2,7 +2,7 @@ namespace vcs_describe_core;
 
 import std;
 
-fn is_short_hex(s: const u8[:]) -> bool {
+inline fn is_short_hex(s: const u8[:]) -> bool {
     if s.len < 4 || s.len > 12 { return false; }
     for i in 0..s.len {
         let b = s[i];
